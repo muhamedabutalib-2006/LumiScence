@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - LumiScence</title>
+    <meta name="description" content="Manage your LumiScence account, orders, and wishlist.">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ── HEADER ── -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="logo">
+                    <h1>LumiScence</h1>
+                    <span class="tagline">Wear Your Light</span>
+                </div>
+                <div class="nav-menu">
+                    <div class="nav-links">
+                        <a href="../index.html" class="nav-link">Home</a>
+                        <a href="../index.html#collections" class="nav-link">Collections</a>
+                        <a href="../index.html#featured" class="nav-link">Featured</a>
+                        <a href="about.html" class="nav-link">About</a>
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <a href="profile.html" class="nav-icon active" title="My Account">
+                        <i class="fas fa-user"></i>
+                    </a>
+                    <a href="cart.html" class="nav-icon cart-icon" title="Shopping Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ── PAGE HERO ── -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>My Account</span>
+                </div>
+                <h1 class="page-title">Welcome back, Reham ✨</h1>
+                <p class="page-subtitle">Manage your orders, wishlist, and account settings</p>
+            </div>
+        </section>
+
+        <!-- ── PROFILE BODY ── -->
+        <section class="profile-section">
+            <div class="container">
+                <div class="profile-layout">
+
+                    <!-- Sidebar -->
+                    <aside class="profile-sidebar fade-in">
+                        <div class="user-info-card">
+                            <div class="user-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Reham Gamal</h3>
+                            <p>rehamgamal@gmail.com</p>
+                        </div>
+
+                        <nav class="profile-nav">
+                            <button class="profile-nav-link active" onclick="switchTab('orders', this)">
+                                <i class="fas fa-box-open"></i> My Orders
+                            </button>
+                            <button class="profile-nav-link" onclick="switchTab('wishlist', this)">
+                                <i class="fas fa-heart"></i> Wishlist
+                            </button>
+                            <button class="profile-nav-link" onclick="switchTab('settings', this)">
+                                <i class="fas fa-cog"></i> Settings
+                            </button>
+                            <button class="profile-nav-link text-danger" onclick="alert('You have been logged out.')">
+                                <i class="fas fa-sign-out-alt"></i> Logout
+                            </button>
+                        </nav>
+                    </aside>
+
+                    <!-- Main Content -->
+                    <div class="profile-content">
+
+                        <!-- ── ORDERS TAB ── -->
+                        <div id="tab-orders" class="profile-tab">
+                            <h2 class="tab-title"><i class="fas fa-box-open" style="color:#667eea; margin-right:.5rem;"></i>Recent Orders</h2>
+
+                            <div class="order-card">
+                                <div class="order-header">
+                                    <div>
+                                        <p class="order-label">Order placed</p>
+                                        <p class="order-value">May 2, 2026</p>
+                                    </div>
+                                    <div>
+                                        <p class="order-label">Total</p>
+                                        <p class="order-value">$89.99</p>
+                                    </div>
+                                    <div>
+                                        <p class="order-label">Order #</p>
+                                        <p class="order-value">ORD-7829</p>
+                                    </div>
+                                </div>
+                                <div class="order-body">
+                                    <div class="order-item-list">
+                                        <div class="order-item">
+                                            <img src="../images/Crochet Cardigan 1.jpg" alt="Autumn Rust Cardigan">
+                                            <div>
+                                                <h4>Autumn Rust Cardigan</h4>
+                                                <p>Size: M &nbsp;|&nbsp; Qty: 1</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="order-actions">
+                                        <span class="status delivered"><i class="fas fa-check-circle"></i> Delivered</span>
+                                        <a href="#" class="btn-outline">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="order-card" style="margin-top: 1.25rem;">
+                                <div class="order-header">
+                                    <div>
+                                        <p class="order-label">Order placed</p>
+                                        <p class="order-value">Apr 14, 2026</p>
+                                    </div>
+                                    <div>
+                                        <p class="order-label">Total</p>
+                                        <p class="order-value">$132.00</p>
+                                    </div>
+                                    <div>
+                                        <p class="order-label">Order #</p>
+                                        <p class="order-value">ORD-6541</p>
+                                    </div>
+                                </div>
+                                <div class="order-body">
+                                    <div class="order-item-list">
+                                        <div class="order-item">
+                                            <img src="../images/Crochet Bag 1.jpg" alt="Vintage Granny Square Bag">
+                                            <div>
+                                                <h4>Vintage Granny Square Bag</h4>
+                                                <p>Color: Earthy &nbsp;|&nbsp; Qty: 1</p>
+                                            </div>
+                                        </div>
+                                        <div class="order-item">
+                                            <img src="../images/Crochet Sweater 1.jpg" alt="Oatmeal Cable Knit Sweater">
+                                            <div>
+                                                <h4>Oatmeal Cable Knit Sweater</h4>
+                                                <p>Size: L &nbsp;|&nbsp; Qty: 1</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="order-actions">
+                                        <span class="status shipped"><i class="fas fa-shipping-fast"></i> Shipped</span>
+                                        <a href="#" class="btn-outline">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ── WISHLIST TAB ── -->
+                        <div id="tab-wishlist" class="profile-tab" style="display: none;">
+                            <h2 class="tab-title"><i class="fas fa-heart" style="color:#667eea; margin-right:.5rem;"></i>Saved Items</h2>
+                            <div class="wishlist-grid">
+                                <div class="product-card">
+                                    <div class="product-image-container">
+                                        <img src="../images/Crochet Sweater 2.jpg" alt="Slouchy Sage Pullover" class="product-image">
+                                        <div class="product-badges"><span class="badge new">Sweaters</span></div>
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Slouchy Sage Pullover</h3>
+                                        <p class="product-description">A deeply comfortable, slouchy pullover in a calming sage green. Features a relaxed drop-shoulder design.</p>
+                                        <div class="product-price"><span class="current-price">$78.00</span></div>
+                                        <button class="add-to-cart-btn" onclick="addToCart(11)">
+                                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="product-card">
+                                    <div class="product-image-container">
+                                        <img src="../images/Crochet Cardigan 3.jpg" alt="Chunky Colorblock Cardigan" class="product-image">
+                                        <div class="product-badges"><span class="badge new">Cardigans</span></div>
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Chunky Colorblock Cardigan</h3>
+                                        <p class="product-description">A bold colorblock cardigan crafted from thick, ultra-soft yarn. Designed to be your coziest statement piece.</p>
+                                        <div class="product-price"><span class="current-price">$110.00</span></div>
+                                        <button class="add-to-cart-btn" onclick="addToCart(8)">
+                                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ── SETTINGS TAB ── -->
+                        <div id="tab-settings" class="profile-tab" style="display: none;">
+                            <h2 class="tab-title"><i class="fas fa-cog" style="color:#667eea; margin-right:.5rem;"></i>Account Settings</h2>
+                            <form class="settings-form" onsubmit="event.preventDefault(); alert('Settings saved successfully!');">
+                                <div>
+                                    <label class="field-label">Full Name</label>
+                                    <input type="text" value="Reham Gamal" placeholder="Your full name">
+                                </div>
+                                <div>
+                                    <label class="field-label">Email Address</label>
+                                    <input type="email" value="rehamgamal@gmail.com" placeholder="Your email">
+                                </div>
+                                <div>
+                                    <label class="field-label">Phone Number</label>
+                                    <input type="tel" value="+20 10 1234 5678" placeholder="Your phone number">
+                                </div>
+                                <div>
+                                    <label class="field-label">New Password</label>
+                                    <input type="password" placeholder="Leave blank to keep current password">
+                                </div>
+                                <div style="padding-top: 0.5rem;">
+                                    <button type="submit" class="btn-primary">
+                                        <i class="fas fa-save"></i> Save Changes
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                    </div><!-- /profile-content -->
+                </div><!-- /profile-layout -->
+            </div><!-- /container -->
+        </section>
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section brand-section">
+                    <div class="footer-logo">
+                        <h3>LumiScence</h3>
+                        <span class="footer-tagline">Wear Your Light</span>
+                    </div>
+                    <p class="brand-description">Illuminating fashion for the modern individual. Handcrafted crochet clothing that combines style, comfort, and sustainability.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#featured">New Arrivals</a></li>
+                        <li><a href="../index.html#featured">Best Sellers</a></li>
+                        <li><a href="cart.html">View Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping &amp; Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2026 LumiScence. All rights reserved.</p>
+                    <div class="payment-methods">
+                        <span>We accept:</span>
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/products.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        function switchTab(tabId, clickedBtn) {
+            // Hide all tabs
+            document.querySelectorAll('.profile-tab').forEach(tab => {
+                tab.style.display = 'none';
+            });
+            // Show clicked tab
+            document.getElementById('tab-' + tabId).style.display = 'block';
+
+            // Update nav button states
+            document.querySelectorAll('.profile-nav-link').forEach(btn => btn.classList.remove('active'));
+            clickedBtn.classList.add('active');
+        }
+    </script>
+</body>
+</html>

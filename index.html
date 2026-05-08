@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LumiScence - Premium Crochet Fashion</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="logo">
+                    <h1>LumiScence</h1>
+                    <span class="tagline">Wear Your Light</span>
+                </div>
+                <div class="nav-menu">
+                    <div class="nav-links">
+                        <a href="index.html" class="nav-link active">Home</a>
+                        <a href="#collections" class="nav-link">Collections</a>
+                        <a href="#featured" class="nav-link">Featured</a>
+                        <a href="pages/about.html" class="nav-link">About</a>
+                        <a href="pages/contact.html" class="nav-link">Contact</a>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <a href="pages/profile.html" class="nav-icon" title="My Account">
+                        <i class="fas fa-user"></i>
+                    </a>
+                    <a href="pages/cart.html" class="nav-icon cart-icon" title="Shopping Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count" id="cart-count-badge">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="title-main">Handcrafted Elegance</span>
+                            <span class="title-sub">Modern Crochet Fashion</span>
+                        </h1>
+                        <p class="hero-description">
+                            Discover premium crochet clothing that radiates confidence. Our curated collections blend 
+                            contemporary design with timeless artisanal craftsmanship, created for those who dare to shine.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#collections" class="btn btn-primary">
+                                <span>Explore Collections</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#featured" class="btn btn-secondary">
+                                <span>Shop All</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Handcrafted</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Unique Designs</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">Eco</span>
+                            <span class="stat-label">Sustainable Yarns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll to explore</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <section class="brand-promise">
+            <div class="container">
+                <div class="promise-grid">
+                    <div class="promise-item">
+                        <div class="promise-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Sustainable Materials</h3>
+                        <p>Ethically sourced, eco-friendly yarns and responsible hand-making practices.</p>
+                    </div>
+                    <div class="promise-item">
+                        <div class="promise-icon">
+                            <i class="fas fa-hands"></i>
+                        </div>
+                        <h3>Artisanal Quality</h3>
+                        <p>Meticulously crocheted pieces crafted with love and attention to detail.</p>
+                    </div>
+                    <div class="promise-item">
+                        <div class="promise-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Worldwide Shipping</h3>
+                        <p>Express delivery globally in eco-conscious packaging.</p>
+                    </div>
+                    <div class="promise-item">
+                        <div class="promise-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Made for You</h3>
+                        <p>Inclusive sizing and custom fit options available for true comfort.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="collections" class="collections-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Collections</h2>
+                    <p class="section-subtitle">Curated crochet fashion that speaks to your soul</p>
+                </div>
+                <div class="collections-grid">
+                    <div class="collection-card">
+                        <div class="collection-image">
+                            <img src="images/Crochet Top 2.jpg" alt="Summer Essentials Collection">
+                            <div class="collection-overlay">
+                                <div class="collection-content">
+                                    <h3>Summer Breeze</h3>
+                                    <p>Light, breathable tops for the warmest days</p>
+                                    <a href="#featured" class="btn btn-light" onclick="filterCategory(['Tops'], true)">Explore Tops</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-image">
+                            <img src="images/Crochet Sweater 1.jpg" alt="Cozy Cardigans">
+                            <div class="collection-overlay">
+                                <div class="collection-content">
+                                    <h3>Cozy Comforts</h3>
+                                    <p>Chunky cardigans and sweaters</p>
+                                    <a href="#featured" class="btn btn-light" onclick="filterCategory(['Cardigans', 'Sweaters'], true)">Shop Knits</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-image">
+                            <img src="images/Crochet Bag 1.jpg" alt="Accessories">
+                            <div class="collection-overlay">
+                                <div class="collection-content">
+                                    <h3>Accessorize</h3>
+                                    <p>Beautiful crochet bags</p>
+                                    <a href="#featured" class="btn btn-light" onclick="filterCategory(['Bags'], true)">Discover</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured" class="featured-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Shop All Pieces</h2>
+                    <p class="section-subtitle">Handpicked crochet items defining modern luxury</p>
+                </div>
+                
+                <!-- Search and Filter Bar -->
+                <div class="search-filter-container">
+                    <div class="search-box">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" id="searchInput" placeholder="Search by name, category, or description...">
+                    </div>
+                    <div class="filter-box">
+                        <button class="filter-btn active" data-category="All">All</button>
+                        <button class="filter-btn" data-category="Cardigans">Cardigans</button>
+                        <button class="filter-btn" data-category="Tops">Tops</button>
+                        <button class="filter-btn" data-category="Sweaters">Sweaters</button>
+                        <button class="filter-btn" data-category="Dresses">Dresses</button>
+                        <button class="filter-btn" data-category="Bags">Bags</button>
+                        <button class="filter-btn" data-category="Scarves">Scarves</button>
+                        <button class="filter-btn" data-category="Beanies">Beanies</button>
+                        <button class="filter-btn" data-category="Hoodies">Hoodies</button>
+                    </div>
+                </div>
+
+                <!-- Products Grid injected via JS -->
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be generated here -->
+                </div>
+                
+                <!-- No Results Message -->
+                <div id="no-results" class="no-results" style="display: none;">
+                    <i class="fas fa-box-open"></i>
+                    <h3>No products found</h3>
+                    <p>Try adjusting your search or filters.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h2>Stay Illuminated</h2>
+                        <p>Join our community and be the first to discover new crochet drops, exclusive offers, and style inspiration.</p>
+                    </div>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email address" required class="email-input">
+                            <button type="submit" class="btn btn-primary">
+                                <span>Subscribe</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                        <p class="form-disclaimer">We respect your privacy. Unsubscribe at any time.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section brand-section">
+                    <div class="footer-logo">
+                        <h3>LumiScence</h3>
+                        <span class="footer-tagline">Wear Your Light</span>
+                    </div>
+                    <p class="brand-description">
+                        Illuminating fashion for the modern individual. Handcrafted crochet clothing that combines style, 
+                        comfort, and sustainability for those who dare to shine.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#featured">All Products</a></li>
+                        <li><a href="#featured" onclick="filterCategory('Cardigans')">Cardigans</a></li>
+                        <li><a href="#featured" onclick="filterCategory('Tops')">Tops & Sweaters</a></li>
+                        <li><a href="#featured" onclick="filterCategory('Accessories')">Accessories</a></li>
+                        <li><a href="pages/cart.html">View Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/about.html">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2026 LumiScence. All rights reserved.</p>
+                    <div class="payment-methods">
+                        <span>We accept:</span>
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

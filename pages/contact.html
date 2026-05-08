@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LumiScence Crochet</title>
+    <meta name="description" content="Get in touch with the LumiScence team for crochet orders, custom requests, or any questions.">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ── HEADER ── -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="logo">
+                    <h1>LumiScence</h1>
+                    <span class="tagline">Wear Your Light</span>
+                </div>
+                <div class="nav-menu">
+                    <div class="nav-links">
+                        <a href="../index.html" class="nav-link">Home</a>
+                        <a href="../index.html#collections" class="nav-link">Collections</a>
+                        <a href="../index.html#featured" class="nav-link">Featured</a>
+                        <a href="about.html" class="nav-link">About</a>
+                        <a href="contact.html" class="nav-link active">Contact</a>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <a href="profile.html" class="nav-icon" title="My Account"><i class="fas fa-user"></i></a>
+                    <a href="cart.html" class="nav-icon cart-icon" title="Shopping Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ── HERO ── -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Contact Us</span>
+                </div>
+                <h1 class="page-title">Get In Touch</h1>
+                <p class="page-subtitle">Questions about a crochet order? Custom requests? We're always happy to help.</p>
+            </div>
+        </section>
+
+        <!-- ── CONTACT BODY ── -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-layout">
+
+                    <!-- Left: Info Cards -->
+                    <div class="contact-info fade-in">
+
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="info-text">
+                                <h4>Email Us</h4>
+                                <p>For general enquiries &amp; orders:<br>
+                                   <a href="mailto:hello@lumiscence.com">hello@lumiscence.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-text">
+                                <h4>Call Us</h4>
+                                <p>Mon–Fri, 9 am – 6 pm (GMT+2)<br>
+                                   <a href="tel:+201012345678">+20 10 1234 5678</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info-text">
+                                <h4>Visit Our Studio</h4>
+                                <p>14 Al-Lasilki Street, Maadi<br>Cairo, Egypt 11728</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-clock"></i></div>
+                            <div class="info-text">
+                                <h4>Studio Hours</h4>
+                                <p>Saturday – Thursday: 10am – 7pm<br>
+                                   Friday: Closed</p>
+                            </div>
+                        </div>
+
+                        <!-- Social block -->
+                        <div class="social-block">
+                            <h4>Follow Our Journey</h4>
+                            <p>Daily crochet inspiration &amp; behind-the-scenes content</p>
+                            <div class="social-links">
+                                <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                                <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                                <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Right: Contact Form -->
+                    <div class="contact-form-card fade-in" style="animation-delay:.1s">
+                        <h2 class="form-heading">Send Us a Message</h2>
+                        <p class="form-subheading">We reply to all messages within 24 hours on business days.</p>
+
+                        <form id="contact-form" novalidate>
+                            <div class="cf-grid">
+                                <div class="cf-group">
+                                    <label for="cf-name">Full Name</label>
+                                    <input type="text" id="cf-name" placeholder="Your full name" required>
+                                </div>
+                                <div class="cf-group">
+                                    <label for="cf-email">Email Address</label>
+                                    <input type="email" id="cf-email" placeholder="your@email.com" required>
+                                </div>
+                                <div class="cf-group">
+                                    <label for="cf-subject">Subject</label>
+                                    <select id="cf-subject">
+                                        <option value="">Select a topic…</option>
+                                        <option>Order Enquiry</option>
+                                        <option>Custom Crochet Request</option>
+                                        <option>Shipping &amp; Returns</option>
+                                        <option>Wholesale / Collaboration</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="cf-group">
+                                    <label for="cf-phone">Phone (optional)</label>
+                                    <input type="tel" id="cf-phone" placeholder="+1 (555) 000-0000">
+                                </div>
+                                <div class="cf-group full">
+                                    <label for="cf-msg">Message</label>
+                                    <textarea id="cf-msg" placeholder="Tell us how we can help — include order numbers or product names if relevant…" required></textarea>
+                                </div>
+                            </div>
+
+                            <button class="submit-btn" type="submit" id="submit-btn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+
+                            <div class="success-msg" id="success-msg">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Your message has been sent! We'll be in touch within 24 hours.</span>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ── FAQ ── -->
+        <section class="map-faq-section">
+            <div class="container">
+                <div class="map-faq-layout">
+
+                    <!-- Embedded Map -->
+                    <div class="map-block">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55243.03348584427!2d31.22!3d29.97!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14584530800c8b41%3A0xa4f56a16e33f5deb!2sCairo%2C%20Egypt!5e0!3m2!1sen!2seg!4v1715000000000!5m2!1sen!2seg"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            title="LumiScence Studio Location — Cairo, Egypt">
+                        </iframe>
+                    </div>
+
+                    <!-- FAQ Accordion -->
+                    <div class="faq-block">
+                        <h3>Frequently Asked Questions</h3>
+
+                        <div class="faq-item">
+                            <button class="faq-q" type="button">
+                                Do you offer custom crochet orders?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-a">
+                                Yes! We love custom commissions. Contact us with your colour preferences, size, and design ideas and we'll send you a quote within 48 hours. Turnaround is typically 2–4 weeks.
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-q" type="button">
+                                How long does shipping take?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-a">
+                                Domestic orders ship within 3–5 business days. International shipping takes 7–14 business days depending on your location. Express options are available at checkout.
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-q" type="button">
+                                What is your return policy?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-a">
+                                We accept returns within 30 days of delivery for unworn items in original condition. Custom or made-to-order pieces are non-refundable. Email us to initiate a return.
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-q" type="button">
+                                Are your yarns eco-friendly?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-a">
+                                All of our yarns are ethically sourced — we prioritise organic cotton, recycled fibres, and OEKO-TEX certified materials to minimise our environmental footprint.
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-q" type="button">
+                                How do I care for my crochet items?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-a">
+                                Hand wash in cool water with a gentle detergent and lay flat to dry. Avoid wringing or tumble drying. Each item comes with a care label for specific instructions.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section brand-section">
+                    <div class="footer-logo">
+                        <h3>LumiScence</h3>
+                        <span class="footer-tagline">Wear Your Light</span>
+                    </div>
+                    <p class="brand-description">Illuminating fashion for the modern individual. Handcrafted crochet clothing that combines style, comfort, and sustainability.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#featured">New Arrivals</a></li>
+                        <li><a href="../index.html#collections">Collections</a></li>
+                        <li><a href="cart.html">View Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping &amp; Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2026 LumiScence. All rights reserved.</p>
+                    <div class="payment-methods">
+                        <span>We accept:</span>
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/products.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        // ── Contact form submission ──
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submit-btn');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending…';
+            btn.disabled = true;
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-check"></i> Sent!';
+                btn.style.background = '#38a169';
+                document.getElementById('success-msg').classList.add('visible');
+                this.reset();
+            }, 1400);
+        });
+
+        // ── FAQ accordion ──
+        document.querySelectorAll('.faq-q').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const isOpen = btn.classList.contains('open');
+                // Close all
+                document.querySelectorAll('.faq-q').forEach(b => {
+                    b.classList.remove('open');
+                    b.nextElementSibling.classList.remove('open');
+                });
+                // Toggle clicked
+                if (!isOpen) {
+                    btn.classList.add('open');
+                    btn.nextElementSibling.classList.add('open');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
